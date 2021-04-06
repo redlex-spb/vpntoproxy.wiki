@@ -314,7 +314,7 @@ Sample answer:
 ### Close the connection/container
 Example request:
 ```http request
-GET /api/vpn/1cdba653864ff248047249fd4a092a388e3b30cffcdf673e2a50205cc99e8ccc
+DELETE /api/vpn/1cdba653864ff248047249fd4a092a388e3b30cffcdf673e2a50205cc99e8ccc
 Host: <server address>:<port specified in the «server» configuration>
 ```
 Sample answer:
