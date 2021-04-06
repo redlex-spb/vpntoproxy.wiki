@@ -258,7 +258,7 @@ Sample answer:
       },
       {
         "Type": "bind",
-        "Source": "/c/Users/Администратор/go/src/vpntoproxy/deployments/docker-vpnwithproxy/vpn/japan.ovpn",
+        "Source": "/home/user/japan.ovpn",
         "Destination": "/vpn/config.ovpn",
         "Mode": "",
         "RW": true,
